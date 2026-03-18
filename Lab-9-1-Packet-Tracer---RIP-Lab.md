@@ -1,22 +1,22 @@
 
-
+R2
 
 <img width="658" height="281" alt="Screenshot 2026-03-17 211857" src="https://github.com/user-attachments/assets/b1062722-c716-438b-8a77-1dde118ae368" />
 
 
-
+R1
 <img width="652" height="311" alt="Screenshot 2026-03-17 212011" src="https://github.com/user-attachments/assets/53ff0a3a-96be-4387-9e06-0f9f72a7adf7" />
 
 
 
-
+R3
 
 <img width="582" height="308" alt="Screenshot 2026-03-17 212220" src="https://github.com/user-attachments/assets/6f778b73-9847-4611-83f0-7cea48aeaf60" />
 
 
 
 
-
+R1 --> R2
 
 
 
