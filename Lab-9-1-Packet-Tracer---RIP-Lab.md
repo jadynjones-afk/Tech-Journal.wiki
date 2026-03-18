@@ -36,7 +36,7 @@ R3 --> R1
 
 
 
-
+R1 --> R3
 
 
 <img width="544" height="515" alt="Screenshot 2026-03-18 115032" src="https://github.com/user-attachments/assets/da960b91-36b7-4364-9389-34305bd51bbb" />
