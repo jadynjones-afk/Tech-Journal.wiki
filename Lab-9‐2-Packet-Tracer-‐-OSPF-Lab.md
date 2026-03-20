@@ -1,0 +1,3 @@
+1. Configuring a ospf network as opposed to a RIP is good for big internet companies and websites use because is specifically made for multiple network because its very specific way of doing all of its things because its a very step by step process doesn't do as much stuff automatically, like RIP does a lot more automatically.
+
+2. i had no trouble shoots with this lab just a but of help needed to understand what I'm looking at.  
