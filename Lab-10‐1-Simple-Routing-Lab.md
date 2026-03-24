@@ -1,0 +1,3 @@
+1. by going to the different Ethernets. 
+2. to go into simulation mode in packet tracer is that you click the option on the bottom right and click the simulation mode
+3. How you set a specific type of information in the packet tracer simulation mode switch the mode you select show all/none and then click edit filters and check the boxes of the information you want to see then close that pop up  window and you should see in the section event filters the information type you want to see   
